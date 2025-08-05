@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">WallMuse</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <!--    <string name="hello_blank_fragment">Hello blank fragment</string>-->
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_community">Community</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Wallpaper Actions -->
+    <string name="set_wallpaper">Set as Wallpaper</string>
+    <string name="set_home">Set as Home Screen</string>
+    <string name="set_lock">Set as Lock Screen</string>
+    <string name="download_wallpaper">Download</string>
+    <string name="add_favorite">Add to Favorites</string>
+    <string name="remove_favorite">Remove Favorite</string>
+
+    <!-- Dialogs & Prompts -->
+    <string name="confirm_download">Download this wallpaper?</string>
+    <string name="confirm_apply">Apply this wallpaper?</string>
+    <string name="wallpaper_applied">Wallpaper applied</string>
+    <string name="download_success">Download started</string>
+    <string name="download_fail">Download failed</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Search wallpapers...</string>
+    <string name="no_results">No wallpapers found</string>
+
+    <!-- Onboarding or Promo -->
+    <string name="welcome_message">Discover aesthetic 4K wallpapers, daily updates, and more.</string>
+
+    <!-- Settings -->
+    <string name="dark_mode">Dark Mode</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="rate_us">Rate Us</string>
+    <string name="share_app">Share App</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string-array name="crop_modes">
+    <item>Center Crop</item>
+    <item>Fit to Screen</item>
+    <item>Stretch</item>
+    <item>Fill Width</item>
+</string-array>
+
+</resources>

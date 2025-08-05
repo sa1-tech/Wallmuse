@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardWallpaper"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="10dp"
+    app:cardUseCompatPadding="true">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Wallpaper Image -->
+        <ImageView
+            android:id="@+id/imgWallpaper"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:background="@drawable/wallmuse"
+            android:scaleType="centerCrop"
+            android:transitionName="wallpaperImage" />
+
+        <!-- Dark gradient overlay -->
+        <View
+            android:id="@+id/overlay"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:layout_alignTop="@id/imgWallpaper" />
+
+        <!-- Favorite Icon -->
+        <ImageButton
+            android:id="@+id/iconFavorite"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:layout_alignParentEnd="true"
+            android:layout_margin="12dp"
+            android:background="@drawable/sv2"
+            android:padding="8dp"
+            android:scaleType="centerInside" />
+
+
+
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

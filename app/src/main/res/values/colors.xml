@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+  <resources>
+      <color name="black">#FF000000</color>
+      <color name="white">#FFFFFFFF</color>
+
+      <!-- Primary App Colors -->
+      <color name="colorPrimary">#1F1F1F</color>
+    <color name="colorPrimaryDark">#0D0D0D</color>
+    <color name="colorAccent">#FF4081</color> <!-- Pink Neon -->
+      <color name="colorSecondary">#5C6BC0</color> <!-- Indigo -->
+
+      <!-- Backgrounds -->
+      <color name="colorBackgroundLight">#FFFFFF</color>
+    <color name="colorBackgroundDark">#121212</color>
+<color name="light_background">#F4F6F8</color>
+
+      <!-- Text Colors -->
+      <color name="colorTextPrimary">#FFFFFF</color>
+    <color name="colorTextSecondary">#BBBBBB</color>
+    <color name="colorTextDark">#000000</color>
+<color name="teal_700">#018786</color>
+
+      <!-- UI Elements -->
+      <color name="categoryOverlay">#66000000</color>
+    <color name="rippleColor">#33FFFFFF</color>
+    <color name="divider">#222222</color>
+
+      <!-- Gradients / Special -->
+      <color name="gradientStart">#FF6E7F</color>
+    <color name="gradientEnd">#BFE9FF</color>
+
+      <!-- Shimmer Placeholder -->
+      <color name="shimmerBase">#E0E0E0</color>
+    <color name="shimmerHighlight">#F5F5F5</color>
+  </resources>

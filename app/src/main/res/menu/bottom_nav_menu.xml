@@ -1,0 +1,18 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/h"
+        android:title="Home" />
+      <item
+          android:id="@+id/nav_favorites"
+          android:icon="@drawable/fav"
+          android:title="Favorites" />
+       <item
+           android:id="@+id/nav_downloads"
+           android:icon="@drawable/down"
+           android:title="Download" />
+    <item
+        android:id="@+id/nav_settings"
+        android:icon="@drawable/setting"
+        android:title="Settings" />
+</menu>
